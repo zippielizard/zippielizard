@@ -1,0 +1,610 @@
+```css
+/* FONTS - Import from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Metamorphous&display=swap');
+
+body {
+  font-family: "Metamorphous", serif;
+}
+
+.topbar {
+  font-family: "Metamorphous", serif;
+}
+
+.navbar {
+  font-family: "Metamorphous", serif;
+}
+
+/* BACKGROUNDS */
+@media screen and (min-width: 601px) {
+  body {
+    background: url('https://i.ibb.co/GQ5xNvYz/Untitled-design.png') center center fixed;
+    background-size: 100%;
+    color: #032F54;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  body {
+    background: url('https://i.ibb.co/H8gzqD3/pexels-pixabay-235985.jpg') center center fixed;
+    background-size: cover;
+    color: #032F54;
+  }
+}
+
+/* SCROLL BOXES */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #6A3F29;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #542F1C;
+}
+
+:root {
+  scrollbar-color: #3E3D1E #A28E6B !important;
+  scrollbar-width: auto;
+}
+
+/* HEADERS */
+h1 {
+  color: #7B1f1D !important;
+  font-size: 64px;
+  text-align: center !important;
+}
+
+h2 {
+  color: #03345D !important;
+  font-size: 24px;
+}
+
+h3 {
+  color: #7B1f1D !important;
+  font-size: 18px;
+}
+
+/* LINKS */
+a:link,
+a:visited {
+  color: #886D39 !important;
+  background: none !important;
+}
+
+a:hover {
+  color: #5A617D !important;
+}
+
+/* MAIN PANEL */
+.container.main {
+  background: rgba(225, 217, 198, .50);
+  border: none;
+  box-shadow: none;
+  border-radius: 5px;
+}
+
+.col-md-9 {
+  background: none;
+}
+
+/* TOPBAR, NAVBAR, & BREADCRUMB */
+.topbar {
+  background: #E1D9C6 !important;
+  color: #03345D !important;
+  border: none !important;
+  border-radius: 0px !important;
+}
+
+.badge {
+  background: #E1D9C6 !important;
+  color: #03345D !important;
+}
+
+.navbar {
+  background: #E1D9C6 !important;
+  color: #03345D !important;
+  border: none !important;
+  border-radius: 0px !important;
+}
+
+.navbar li a:hover {
+  background: #E1D9C6 !important;
+  color: #03345D !important;
+}
+
+.navbar-toggle {
+  border: none !important;
+  background: transparent !important;
+}
+
+.navbar-collapse {
+  box-shadow: none !important;
+  border-top: none !important;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  background: #03345D !important;
+  color: #E1D9C6 !important;
+  border: none !important;
+  border-radius: 0px !important;
+}
+
+.breadcrumb .active {
+  color: #03345D;
+}
+
+/* ALERTS */
+.alert {
+  background: #7B1f1D !important;
+  color: #BF1E07 !important;
+  border: none !important;
+  border-radius: 0px !important;
+  text-align: center !important;
+}
+
+.alert-warning {
+  background: #7B1f1D !important;
+  color: #BF1E07 !important;
+}
+
+.alert-danger {
+  background: #7B1f1D !important;
+  color: #BF1E07 !important;
+}
+
+.alert-success {
+  background: #7B1f1D !important;
+  color: #03345D !important;
+}
+
+/* COMMENT BOX */
+div#commentBox {
+  background: #03345D !important;
+  border: none !important;
+  border-radius: 0px !important;
+  color: #886D39 !important;
+}
+
+.comment {
+  background: #032F54 !important;
+  border: none !important;
+  border-bottom: none !important;
+  border-radius: 0px !important;
+  color: #886D39 !important;
+  text-align: center !important;
+}
+
+.text-muted {
+  color: #886D39 !important;
+}
+
+input.bad {
+  background: #7B1f1D !important;
+  color: #E1D9C6 !important;
+}
+
+input.bad a {
+  color: #E1D9C6 !important;
+}
+
+table#player.table hr {
+  display: none !important;
+}
+
+table#player.table div.xlarge {
+  margin-top: 10px !important;
+}
+
+/* SIDE PANELS */
+.panel {
+  background: #03345D !important;
+  color: #886D39 !important;
+  border: none !important;
+  border-radius: 0px !important;
+  box-shadow: none !important;
+}
+
+/* PROGRESS BARS */
+.progress-bar {
+  background: #E1D9C6 !important;
+  border-radius: 0px !important;
+}
+
+/* ENERGY */
+.progress-bar-warning {
+  background: #5A617D !important;
+  color: #03345D !important;
+}
+
+/* HUNGER */
+.progress-bar-danger {
+  background: #5A617D !important;
+  color: #03345D !important;
+}
+
+/* EXP + ACHIEVEMENTS */
+.progress-bar-success {
+  background: #5A617D !important;
+  color: #03345D !important;
+}
+
+/* Progress text */
+.progress div {
+  color: #886D39 !important;
+}
+
+/* Progress background */
+.progress {
+  background: #e3dcca !important;
+  color: #E7B999 !important;
+  border-radius: 0px !important;
+}
+
+/* CHAT */
+.s-chat-message:nth-child(even) {
+  background: #03345D !important;
+  border: none !important;
+}
+
+.s-chat-message:nth-child(odd) {
+  background-color: #032F54 !important;
+}
+
+.s-chat-message__pinned {
+  background: #E1D9C6 !important;
+  color: #BF1E07 !important;
+  border: none !important;
+}
+
+.s-chat-message_timestamp {
+  color: #BF1E07 !important;
+}
+
+#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+  background-color: #03345D !important;
+  border-left: 6px solid #032F54 !important;
+  color: #886D39 !important;
+  border-top-right-radius: 5px !important;
+  border-bottom-right-radius: 5px !important;
+}
+
+.s-chat-message.s-chat-message_mention a,
+.s-chat-message.s-chat-message_mention a:visited {
+  color: #886D39 !important;
+}
+
+div#chatMessageContainer {
+  border: none !important;
+}
+
+button#label_currentChannel {
+  background: transparent !important;
+  color: #886D39 !important;
+  border: none !important;
+  border-radius: 5px !important;
+}
+
+div#lblCharacterCounter {
+  color: #886D39 !important;
+}
+
+.s-chat-sidebar #fraChatChannelMenu,
+button.channelSwitcher,
+button.channelSwitcher.active {
+  background: transparent !important;
+  color: #886D39 !important;
+  border: none !important;
+  border-radius: 5px !important;
+  box-shadow: none !important;
+}
+
+#fra_chatContainer .channelMenu .channelSwitcher:hover {
+  background: #E7B999;
+}
+
+html.nolayout {
+  background: none !important;
+}
+
+/* Emote List */
+div.emoteList.active {
+  background: #E7B999 !important;
+  border: 1px solid #03345D !important;
+  box-shadow: none !important;
+}
+
+div.emoteList.active::before {
+  background: #E7B999;
+  border-top: none !important;
+  border: 1px solid #03345D !important;
+}
+
+/* FAPA, KING DYNASTY, ETC. */
+.feature {
+  background: #03345D !important;
+  color: #886D39 !important;
+  border: 3px double #032F54 !important;
+  border-radius: 0px !important;
+}
+
+div.left {
+  background: #03345D !important;
+  color: #886D39 !important;
+  border: none !important;
+  border-radius: 0px !important;
+}
+
+.xsmall {
+  font-size: 14px !important;
+}
+
+/* LION INFO */
+.table {
+  background: rgba(225, 217, 198, .50);
+  border: none !important;
+  border-collapse: separate;
+  border-radius: 0px;
+}
+
+.top,
+.bottom,
+th {
+  background: #7B1f1D !important;
+  color: #886D39 !important;
+  border: none !important;
+  border-radius: 0px !important;
+}
+
+.table .left {
+  background: #886D39;
+  border-radius: 0px !important;
+}
+
+.inner-table .left {
+  background: #032F54 !important;
+  border-radius: 0px !important;
+}
+
+.inner-table .right {
+  background: #03345D !important;
+  border-radius: 0px !important;
+  color: #886D39 !important;
+}
+
+.right_odd {
+  background: none !important;
+}
+
+/* AVATAR OPACITY */
+div#lion_image {
+  opacity: 1.0;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+table#player img {
+  opacity: 1.0;
+  border-radius: 50%;
+}
+
+/* LIODEN LOGO REPLACER */
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+  display: none;
+}
+
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
+  content: url('https://i.ibb.co/L7Yf5bK/lioden-logo-placeholder.png');
+}
+
+/* TEXT BOXES & BUTTONS */
+input,
+textarea,
+select,
+button.button,
+a.btn.btn-default.button {
+  background: #032F54 !important;
+  border: none !important;
+  border-radius: 0px !important;
+  color: #886D39 !important;
+  text-shadow: none !important;
+}
+
+/* CAVE NAMES */
+.cave-grid,
+.mound-grid {
+  background: #032F54 !important;
+  color: #886D39 !important;
+  border: none !important;
+  border-radius: 0px !important;
+}
+
+/* CAVE & MOUND COVERS */
+div.cave-grid>img {
+  content: url('https://i.ibb.co/VYgTvZ41/oops-all-lions-1.png') !important;
+  width: 75px;
+  height: 75px;
+}
+
+a[href$="559090"]>div.cave-grid>img {
+  content: url('https://i.ibb.co/VYgTvZ41/oops-all-lions-1.png')!important;
+  width: 258px !important;
+  height: auto !important;
+}
+
+div.cave-grid>img[src$="unsortedlionsbanner.png"] {
+  content: url('https://i.ibb.co/RGGrgG1K/aberdeen-1.jpg')!important;
+  width: 75px;
+  height: 75px;
+}
+
+div.cave-grid>img[src$="nestingbanner.png"] {
+  content: url('https://i.ibb.co/WYFDC0x/medieval-lion.jpg')!important;
+}
+
+div.cave-grid>img[src$="prideoverviewbanner.png"] {
+  content: url('https://i.ibb.co/yCWbmzV/lion-beast.jpg')!important;
+  width: 75px;
+  height: 75px;
+}
+
+/* Beetle mounds */
+div.mound-grid>img[src$="beetleunsorted.png"] {
+  content: url('https://i.ibb.co/kFwdd6S/unsorted-beetles-1.png') !important;
+  background-size: cover;
+  width: 100%;
+  height: auto;
+}
+
+div.mound-grid>img[src$="beetlemound.png"] {
+  content: url('https://i.ibb.co/yBkrNBNL/aberdeen-bat-1.png') !important;
+  background-size: cover;
+  width: 100%;
+  height: auto;
+}
+
+/* CAVE COMPATIBILITY */
+.featured-lion {
+  background: #032F54 !important;
+  color: #886D39 !important;
+  border: none !important;
+  border-radius: 0px !important;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 640px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+img[src*="cave/default"] {
+  content: url('https://i.ibb.co/L7Yf5bK/lioden-logo-placeholder.png') !important;
+}
+
+table#pride.table,
+table#pride.table a,
+table#pride.table a:visited {
+  color: #886D39 !important;
+}
+
+table#pride.table .xsmall {
+  font-size: 12px !important;
+}
+
+/* NO LINK UNDERLINE */
+.footer a:link,
+.footer a:visited,
+.footer a:active {
+  border-bottom: none !important;
+}
+
+td.bottom a,
+th a {
+  border-bottom: none !important;
+}
+
+/* BOXES */
+.boxcontainer {
+  background: none;
+  height: 75px;
+  padding: 0px;
+  display: block;
+  justify-content: center;
+  transition: 1s;
+}
+
+.boxcontainer:hover {
+  height: 250px;
+}
+
+.Box1 {
+  float: left;
+  background: #032F54 !important;
+  color: #886D39 !important;
+  border: none !important;
+  border-radius: 0px !important;
+  padding: 5px;
+  height: 75px;
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 10px;
+  transition: 1s;
+}
+
+.Box1:hover {
+  overflow-y: auto;
+  height: 250px;
+}
+
+.Box2 {
+  float: right;
+  background: #032F54 !important;
+  color: #886D39 !important;
+  border: none !important;
+  border-radius: 0px !important;
+  padding: 5px;
+  height: 75px;
+  width: 30%;
+  overflow: hidden;
+  margin-bottom: 10px;
+  transition: 1s;
+}
+
+.Box2:hover {
+  overflow-y: auto;
+  height: 250px;
+}
+
+.Box3 {
+  float: right;
+  background: #032F54 !important;
+  color: #886D39 !important;
+  border: none !important;
+  border-radius: 0px !important;
+  padding: 5px;
+  height: 75px;
+  width: 65%;
+  overflow: hidden;
+  margin-bottom: 10px;
+  transition: 1s;
+}
+
+.Box3:hover {
+  overflow-y: auto;
+  height: 250px;
+}
+
+/* CUSTOM CURSOR */
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/world-of-warcraft-wow-hand-armor-0d67e864-32.webp') 32 32, auto !important;
+}
+
+/* CREDIT */
+.breadcrumb::after {
+  content: "css template by katie (#106445) & jester (#187561)";
+  color: #886D39;
+  position: absolute;
+  right: 15%;
+  z-index: 100;
+}
+
+@media only screen and (max-width: 1199px) and (min-width: 992px) {
+  .breadcrumb::after {
+    right: 20%;
+  }
+}
+
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+  .breadcrumb::after {
+    right: 20%;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .breadcrumb::after {
+    right: 22%;
+  }
+}
+```
